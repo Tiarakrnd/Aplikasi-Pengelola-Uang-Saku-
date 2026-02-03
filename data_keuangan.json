@@ -1,0 +1,71 @@
+{
+  "saldo": 95070.0,
+  "transactions": [
+    {
+      "type": "pemasukan",
+      "amount": 15.0,
+      "description": "uang sekolah",
+      "timestamp": "2026-02-03T06:04:43.419188"
+    },
+    {
+      "type": "pengeluaran",
+      "amount": 10.0,
+      "description": "beli pempek",
+      "timestamp": "2026-02-03T06:05:09.166056"
+    },
+    {
+      "type": "pemasukan",
+      "amount": 20.0,
+      "description": "uang jajan",
+      "timestamp": "2026-02-03T06:10:06.789027"
+    },
+    {
+      "type": "pengeluaran",
+      "amount": 5.0,
+      "description": "jajan dimsum goreng",
+      "timestamp": "2026-02-03T06:10:58.308270"
+    },
+    {
+      "type": "pemasukan",
+      "amount": 100.0,
+      "description": "uang jajan tambahan",
+      "timestamp": "2026-02-03T06:14:45.563938"
+    },
+    {
+      "type": "pengeluaran",
+      "amount": 50.0,
+      "description": "beli lip balm",
+      "timestamp": "2026-02-03T06:15:41.427566"
+    },
+    {
+      "type": "pemasukan",
+      "amount": 100000.0,
+      "description": "",
+      "timestamp": "2026-02-03T06:17:53.166723"
+    },
+    {
+      "type": "pengeluaran",
+      "amount": 30000.0,
+      "description": "jajan",
+      "timestamp": "2026-02-03T06:18:18.511020"
+    },
+    {
+      "type": "pemasukan",
+      "amount": 10000.0,
+      "description": "sisa uang jajan di sekolah",
+      "timestamp": "2026-02-03T06:20:32.043065"
+    },
+    {
+      "type": "pengeluaran",
+      "amount": 5000.0,
+      "description": "jajan dimsum goreng",
+      "timestamp": "2026-02-03T06:20:49.340453"
+    },
+    {
+      "type": "pemasukan",
+      "amount": 20000.0,
+      "description": "dikasih ibu",
+      "timestamp": "2026-02-03T06:26:54.242418"
+    }
+  ]
+}
